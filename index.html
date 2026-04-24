@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nguyen Lab | Computational Systems Oncology</title>
+    <meta
+      name="description"
+      content="Nguyen Lab at the University of Adelaide develops computational and experimental approaches for signalling networks, adaptive drug resistance and personalised oncology."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Nguyen Lab home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
+            <circle cx="12" cy="16" r="6"></circle>
+            <circle cx="32" cy="32" r="6"></circle>
+            <circle cx="52" cy="18" r="6"></circle>
+            <circle cx="48" cy="48" r="6"></circle>
+            <path d="M18 18 L27 28 M37 29 L46 21 M36 35 L44 44 M17 17 L45 44"></path>
+          </svg>
+        </span>
+        <span>
+          <strong>Nguyen Lab</strong>
+          <small>Computational Systems Oncology</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#people">People</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">University of Adelaide • SAiGENCI</p>
+          <h1>Mechanistic models for signalling, resistance and precision oncology.</h1>
+          <p class="hero-lede">
+            Nguyen Lab studies how signalling networks, feedback control and pathway crosstalk shape
+            cancer cell behaviour. The lab combines mechanistic modelling, bioinformatics, AI-informed
+            analysis and experimental validation to understand adaptive resistance and support more
+            quantitative, personalised oncology.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button" href="#research">Explore the research</a>
+            <a class="button button-secondary" href="#contact">Contact the lab</a>
+          </div>
+
+          <ul class="hero-notes" aria-label="Lab highlights">
+            <li>Program Leader, Computational Systems Oncology</li>
+            <li>Integrated Network Modelling Laboratory</li>
+            <li>Eligible to supervise Masters and PhD students</li>
+          </ul>
+        </div>
+
+        <div
+          class="hero-visual"
+          id="network-stage"
+          data-reveal
+          aria-label="Interactive signalling network illustration"
+        >
+          <div class="hero-annotation">Drag the pathway nodes</div>
+
+          <div class="equation equation-a">dx/dt = f(x, u, θ)</div>
+          <div class="equation equation-b">feedback + crosstalk + perturbation</div>
+          <div class="equation equation-c">x(t + Δt) = x(t) + F(x, t)</div>
+          <div class="equation equation-d">argmax synergy(i, j)</div>
+
+          <svg class="network-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <line data-from="egfr" data-to="pi3k"></line>
+            <line data-from="pi3k" data-to="akt"></line>
+            <line data-from="akt" data-to="mtor"></line>
+            <line data-from="mtor" data-to="response"></line>
+            <line data-from="yap" data-to="response"></line>
+            <line data-from="feedback" data-to="akt"></line>
+            <line data-from="feedback" data-to="yap"></line>
+            <line data-from="egfr" data-to="feedback"></line>
+          </svg>
+
+          <div class="membrane" aria-hidden="true"></div>
+
+          <div class="network-node" data-node="egfr" data-x="20" data-y="20">
+            <span>EGFR</span>
+            <small>receptor input</small>
+          </div>
+          <div class="network-node" data-node="pi3k" data-x="40" data-y="30">
+            <span>PI3K</span>
+            <small>signalling hub</small>
+          </div>
+          <div class="network-node" data-node="akt" data-x="55" data-y="48">
+            <span>AKT</span>
+            <small>state control</small>
+          </div>
+          <div class="network-node" data-node="mtor" data-x="70" data-y="34">
+            <span>mTOR</span>
+            <small>growth logic</small>
+          </div>
+          <div class="network-node" data-node="yap" data-x="63" data-y="73">
+            <span>YAP/TEAD</span>
+            <small>transcriptional switch</small>
+          </div>
+          <div class="network-node network-node-accent" data-node="feedback" data-x="29" data-y="68">
+            <span>Feedback</span>
+            <small>rewiring</small>
+          </div>
+          <div class="network-node network-node-wide" data-node="response" data-x="75" data-y="63">
+            <span>Drug response</span>
+            <small>prediction and design</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-panel" id="about">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Research profile</p>
+          <h2>Computational cancer research with mechanistic depth</h2>
+        </div>
+
+        <div class="intro-grid">
+          <div class="prose" data-reveal>
+            <p>
+              Professor Lan Nguyen leads the Computational Systems Oncology programme at the South
+              Australian immunoGENomics Cancer Institute (SAiGENCI), University of Adelaide. Public
+              institutional profiles describe a research programme centred on experimentally informed
+              computational modelling of cell signalling and cell-fate control, with particular emphasis
+              on cancer biology and therapy resistance.
+            </p>
+            <p>
+              The lab’s systems perspective starts from a simple observation: pathways do not act in
+              isolation. Feedback loops, molecular crosstalk and state-dependent dynamics shape how
+              cells respond to stress, perturbation and treatment. To study that complexity, the group
+              iterates between model construction, simulation, multi-omics analysis and wet-lab
+              validation.
+            </p>
+          </div>
+
+          <div class="fact-grid" data-reveal>
+            <article class="fact-card">
+              <h3>Research setting</h3>
+              <p>SAiGENCI, College of Health, University of Adelaide</p>
+            </article>
+            <article class="fact-card">
+              <h3>Programme lead</h3>
+              <p>Professor Lan Nguyen</p>
+            </article>
+            <article class="fact-card">
+              <h3>Current emphasis</h3>
+              <p>Adaptive resistance, signalling network remodelling and quantitative oncology</p>
+            </article>
+            <article class="fact-card">
+              <h3>Core approach</h3>
+              <p>Mechanistic ODE models, AI and bioinformatics, plus experimental validation</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="research">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Research themes</p>
+          <h2>Where the lab is working now</h2>
+        </div>
+
+        <div class="research-grid">
+          <article class="theme-card" data-reveal>
+            <h3>Adaptive resistance and network rewiring</h3>
+            <p>
+              A major theme is understanding how tumour cells re-route signalling under targeted
+              treatment, then using quantitative models to identify combinations that can close those
+              escape routes.
+            </p>
+          </article>
+          <article class="theme-card" data-reveal>
+            <h3>Mechanistic modelling of pathway dynamics</h3>
+            <p>
+              The lab develops dynamic, multi-pathway models to capture feedback, competition and
+              non-linear behaviour across critical oncogenic signalling systems.
+            </p>
+          </article>
+          <article class="theme-card" data-reveal>
+            <h3>AI, bioinformatics and biomarker discovery</h3>
+            <p>
+              Public programme descriptions highlight an integrated use of modelling, multi-omics and
+              AI-informed analysis to refine prediction, prioritise biomarkers and interpret complex
+              cancer data.
+            </p>
+          </article>
+          <article class="theme-card" data-reveal>
+            <h3>Towards predictive and personalised oncology</h3>
+            <p>
+              The group is working towards decision-support style frameworks for therapeutic design,
+              including response prediction, digital twin concepts and rational combination strategies.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-panel">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Integrated workflow</p>
+          <h2>Model building as an iterative experimental cycle</h2>
+        </div>
+
+        <div class="workflow" data-reveal>
+          <article class="workflow-step">
+            <span class="workflow-number">01</span>
+            <h3>Data generation</h3>
+            <p>Wet-lab assays, imaging, phosphoproteomics, RNA-seq and perturbation datasets.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-number">02</span>
+            <h3>Mechanistic construction</h3>
+            <p>ODE and dynamic network models built around pathway architecture, crosstalk and feedback.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-number">03</span>
+            <h3>Calibration and analysis</h3>
+            <p>Parameter estimation, sensitivity analysis and high-dimensional systems interrogation.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-number">04</span>
+            <h3>Prediction</h3>
+            <p>Simulation-driven prioritisation of vulnerabilities, biomarkers and drug combinations.</p>
+          </article>
+          <article class="workflow-step">
+            <span class="workflow-number">05</span>
+            <h3>Validation</h3>
+            <p>Experimental testing and refinement, feeding the next cycle of model improvement.</p>
+          </article>
+        </div>
+
+        <div class="methods-layout">
+          <div class="chip-panel" data-reveal>
+            <h3>Selected methods and expertise</h3>
+            <div class="chip-group">
+              <span>ODE modelling</span>
+              <span>Agent-based modelling</span>
+              <span>Pathway simulation</span>
+              <span>Parameter estimation</span>
+              <span>Sensitivity analysis</span>
+              <span>Dynamic visualisation</span>
+              <span>CRISPR / siRNA</span>
+              <span>Cell imaging</span>
+              <span>RNA-seq</span>
+              <span>Phosphoproteomics</span>
+              <span>Immunoblotting</span>
+              <span>RPPA</span>
+            </div>
+          </div>
+
+          <div class="equation-panel" data-reveal>
+            <p class="equation-label">Mechanistic framing</p>
+            <pre><code>State vector:     x(t)
+Perturbation:     u(t)
+Parameters:       θ
+
+Dynamics:
+dx/dt = f(x, u, θ)
+
+Objective:
+identify controllable network states
+and therapeutically useful combinations</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Pathway landscape</p>
+          <h2>Biological systems referenced in the lab’s public research descriptions</h2>
+        </div>
+
+        <div class="pathway-panel" data-reveal>
+          <div class="chip-group chip-group-pathways">
+            <span>PI3K-AKT-mTOR</span>
+            <span>FGFR signalling</span>
+            <span>MAPK / ERK</span>
+            <span>Hippo-YAP</span>
+            <span>TGF-β</span>
+            <span>JNK</span>
+            <span>Rac-Rho</span>
+            <span>TCR signalling</span>
+            <span>Cell-fate control</span>
+            <span>Feedback networks</span>
+            <span>Adaptive resistance</span>
+            <span>Combination therapy design</span>
+          </div>
+          <p>
+            Public Adelaide and SAiGENCI materials describe modelling work spanning multiple signalling
+            axes rather than single isolated pathways, reflecting the lab’s emphasis on network-level
+            behaviour and therapeutic response.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-panel" id="people">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">People</p>
+          <h2>Current public lab listings</h2>
+        </div>
+
+        <p class="section-note" data-reveal>
+          The following members are named on current public SAiGENCI listings for the Integrated
+          Network Modelling Laboratory.
+        </p>
+
+        <div class="people-grid">
+          <article class="person-card" data-reveal>
+            <div class="avatar">LN</div>
+            <h3>Professor Lan Nguyen</h3>
+            <p>Program Leader, Computational Systems Oncology and Group Leader, Integrated Network Modelling Laboratory</p>
+          </article>
+          <article class="person-card" data-reveal>
+            <div class="avatar">AH</div>
+            <h3>Dr Anthony Hart</h3>
+            <p>Postdoctoral Researcher</p>
+          </article>
+          <article class="person-card" data-reveal>
+            <div class="avatar">SM</div>
+            <h3>Dr Chui Yan (Shanice) Mah</h3>
+            <p>Research and Laboratory Manager</p>
+          </article>
+          <article class="person-card" data-reveal>
+            <div class="avatar">SS</div>
+            <h3>Dr Sungyoung Shin</h3>
+            <p>Postdoctoral Researcher</p>
+          </article>
+          <article class="person-card" data-reveal>
+            <div class="avatar">TO</div>
+            <h3>Taha Osman</h3>
+            <p>PhD Candidate</p>
+          </article>
+          <article class="person-card" data-reveal>
+            <div class="avatar">ZX</div>
+            <h3>Zikang Xu</h3>
+            <p>PhD Candidate</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="publications">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Selected publications</p>
+          <h2>Examples of the lab’s modelling and systems oncology work</h2>
+        </div>
+
+        <div class="publication-grid">
+          <article class="publication-card" data-reveal>
+            <p class="publication-meta">2025 • Nature Communications</p>
+            <h3>Activation of CAMK2 by pseudokinase PEAK1 represents a targetable pathway in triple negative breast cancer.</h3>
+            <p>Recent work on signalling vulnerability and targetable pathway logic in triple-negative breast cancer.</p>
+            <a href="https://doi.org/10.1038/s41467-025-57046-8">View publication</a>
+          </article>
+          <article class="publication-card" data-reveal>
+            <p class="publication-meta">2025 • Current Opinion in Systems Biology</p>
+            <h3>From shallow to deep: The evolution of machine learning and mechanistic model integration in cancer research.</h3>
+            <p>A review of how data-driven and mechanistic frameworks can be integrated in contemporary cancer research.</p>
+            <a href="https://doi.org/10.1016/j.coisb.2025.100541">View publication</a>
+          </article>
+          <article class="publication-card" data-reveal>
+            <p class="publication-meta">2024 • Cancer Research</p>
+            <h3>Integrative Modeling of Signaling Network Dynamics Identifies Cell Type-Selective Therapeutic Strategies for FGFR4-Driven Cancers.</h3>
+            <p>Integrative modelling used to expose network dynamics and therapeutic opportunities in FGFR4-driven disease.</p>
+            <a href="https://doi.org/10.1158/0008-5472.CAN-23-3409">View publication</a>
+          </article>
+          <article class="publication-card" data-reveal>
+            <p class="publication-meta">2024 • iScience</p>
+            <h3>Integrative modeling and analysis of signaling crosstalk reveal molecular switches coordinating Yes-associated protein transcriptional activities.</h3>
+            <p>Mechanistic analysis of signalling crosstalk and YAP-centred transcriptional control.</p>
+            <a href="https://doi.org/10.1016/j.isci.2024.109031">View publication</a>
+          </article>
+          <article class="publication-card" data-reveal>
+            <p class="publication-meta">2021 • PLOS Computational Biology</p>
+            <h3>Dynamic modelling of the PI3K/MTOR signalling network uncovers biphasic dependence of mTORC1 activity on the mTORC2 subunit SIN1.</h3>
+            <p>An example of the lab’s work on feedback-rich pathway dynamics in the PI3K-mTOR system.</p>
+            <a href="https://doi.org/10.1371/journal.pcbi.1008513">View publication</a>
+          </article>
+          <article class="publication-card" data-reveal>
+            <p class="publication-meta">2018 • PLOS Computational Biology</p>
+            <h3>Systems modelling of the EGFR-PYK2-c-Met interaction network predicts and prioritizes synergistic drug combinations for triple-negative breast cancer.</h3>
+            <p>Mechanistic network modelling applied to rational prioritisation of combinatorial strategies in TNBC.</p>
+            <a href="https://doi.org/10.1371/journal.pcbi.1006192">View publication</a>
+          </article>
+        </div>
+
+        <div class="link-row" data-reveal>
+          <a class="button button-secondary" href="https://researchers.adelaide.edu.au/profile/lan.nguyen">Full publication profile</a>
+        </div>
+      </section>
+
+      <section class="section section-panel">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Public indicators</p>
+          <h2>Selected context from institutional profiles</h2>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card" data-reveal>
+            <strong>&gt;$5.5M</strong>
+            <span>competitive CIA funding listed on the Adelaide profile</span>
+          </article>
+          <article class="stat-card" data-reveal>
+            <strong>MACSYS</strong>
+            <span>Chief Investigator role listed for the ARC Centre of Excellence in Mathematical Modelling of Cellular Systems</span>
+          </article>
+          <article class="stat-card" data-reveal>
+            <strong>Masters / PhD</strong>
+            <span>publicly listed supervision availability for higher degree research students</span>
+          </article>
+          <article class="stat-card" data-reveal>
+            <strong>Adelaide</strong>
+            <span>Level 9, AHMS Building, South Australian immunoGENomics Cancer Institute</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2>Enquiries, supervision and collaboration</h2>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card" data-reveal>
+            <h3>Lab contact</h3>
+            <p>
+              Professor Lan Nguyen<br />
+              Program Leader, Computational Systems Oncology<br />
+              South Australian immunoGENomics Cancer Institute
+            </p>
+            <p>
+              <a href="mailto:lan.nguyen@adelaide.edu.au">lan.nguyen@adelaide.edu.au</a>
+            </p>
+          </article>
+          <article class="contact-card" data-reveal>
+            <h3>Location</h3>
+            <p>
+              Level 9, AHMS Building<br />
+              The University of Adelaide<br />
+              Adelaide SA 5005<br />
+              Australia
+            </p>
+          </article>
+          <article class="contact-card" data-reveal>
+            <h3>Official links</h3>
+            <p><a href="https://researchers.adelaide.edu.au/profile/lan.nguyen">University profile</a></p>
+            <p><a href="https://orcid.org/0000-0003-4040-7705">ORCID</a></p>
+            <p><a href="https://www.adelaide.edu.au/saigenci/">SAiGENCI</a></p>
+          </article>
+        </div>
+
+        <p class="source-note" data-reveal>
+          This site draft is based on publicly accessible University of Adelaide and SAiGENCI materials,
+          together with publication metadata from publisher and index pages accessed on 24 April 2026.
+          For official and fully current details, please refer to the linked institutional pages.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Nguyen Lab site concept for GitHub Pages • Drafted in British English</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
